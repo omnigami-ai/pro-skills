@@ -31,6 +31,17 @@ These listings hold no steps or code. omnigami's free skills are free with an om
 | [Exploded view film](https://omnigami.ai/skills/exploded-view-film) | An exploded view film of your physical product, from its real internal parts. | $7.99 | [Product film](https://omnigami.ai/skills/product-film) |
 | [Case study deck](https://omnigami.ai/skills/case-study-deck) | One customer. One decision. A story worth showing. | $4.99 | |
 | [How-to carousel](https://omnigami.ai/skills/how-to-carousel) | Teach one useful thing, one page at a time. | $4.99 | |
+| [Flowing Color SaaS Site](https://omnigami.ai/skills/flowing-color-saas-site) | An airy SaaS site built around your real product. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Black Stage Product Site](https://omnigami.ai/skills/black-stage-product-site) | Your product, lit on a black stage. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Bold Type Product Site](https://omnigami.ai/skills/bold-type-product-site) | Huge type, bright color and your real product. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Terrain White Site](https://omnigami.ai/skills/terrain-white-site) | A calm white site with your product large in its world. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Modular Color Site](https://omnigami.ai/skills/modular-color-site) | A colorful tile site with your real screens at the center. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Editorial Blue SaaS Site](https://omnigami.ai/skills/editorial-blue-saas-site) | Blue editorial pages, with your product as the picture. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Black Serif Luxury Site](https://omnigami.ai/skills/black-serif-luxury-site) | A dark, refined site for products made with care. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Bold Red Startup Site](https://omnigami.ai/skills/bold-red-startup-site) | A loud red startup site, with your real screens up front. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Dark Technical Product Site](https://omnigami.ai/skills/dark-technical-product-site) | An engineered, dark website for a precise product. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Photo Glass Product Site](https://omnigami.ai/skills/photo-glass-product-site) | Your product, photographed in its world, behind glass. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Calm Health App Site](https://omnigami.ai/skills/calm-health-app-site) | A calm, clear website for an app people trust. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
 
-Or get all 23 with the [omnigami pass](https://omnigami.ai/skills/pass).
+Or get all 34 with the [omnigami pass](https://omnigami.ai/skills/pass).
 omnigami is not affiliated with Anthropic.

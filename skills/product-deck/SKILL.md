@@ -5,7 +5,7 @@ description: "Product deck: give your product the floor. Turn your real product 
 
 # Product deck (listing)
 
-This is the listing of an omnigami Pro skill. The skill itself is in a private repository that buyers get access to;
+This is the listing of an omnigami Pro skill. The complete skill is delivered through the omnigami installer;
 this folder holds no steps or code, so don't try to make anything from it.
 
 **What it makes:** Give your product the floor. Turn your real product screens into a presentation with a clear story. Pair large product details with photographs and concise talking points, then present in the browser or share a matching PDF, silent MP4 and PowerPoint file with editable text.
@@ -22,8 +22,3 @@ omnigami has no free skill that does the same job.
 Sign in with the email used for payment. Copy the install prompt at https://omnigami.ai/skills/product-deck, or run `npx omnigami login`,
 then `npx omnigami install product-deck`. Signed-in download is also available.
 
-GitHub remains an alternative: connect it in [Your skills](https://omnigami.ai/account), accept the invitation, then install
-the full skill, which replaces this listing:
-
-- Any agent that reads SKILL.md: `npx skills add omnigami-ai/product-deck`
-- Claude Code: `/plugin marketplace add omnigami-ai/skills`, then `/plugin install omnigami-product-deck@omnigami`

@@ -5,7 +5,7 @@ description: "Screen-lit mockups: your app, lit by its own screen. Give your dar
 
 # Screen-lit mockups (listing)
 
-This is the listing of an omnigami Pro skill. The skill itself is in a private repository that buyers get access to;
+This is the listing of an omnigami Pro skill. The complete skill is delivered through the omnigami installer;
 this folder holds no steps or code, so don't try to make anything from it.
 
 **What it makes:** Your app, lit by its own screen. Give your dark app a photographic phone in three moods: original, closer and lower, or diagonal. Show a real result, add a short headline, or use a tall crop. Get wide and tall PNGs, 360 px review copies and editable inputs, ready to render without Blender.
@@ -23,8 +23,3 @@ https://omnigami.ai/skills/device-mockups (copy its install prompt there, or run
 Sign in with the email used for payment. Copy the install prompt at https://omnigami.ai/skills/screen-lit-mockups, or run `npx omnigami login`,
 then `npx omnigami install screen-lit-mockups`. Signed-in download is also available.
 
-GitHub remains an alternative: connect it in [Your skills](https://omnigami.ai/account), accept the invitation, then install
-the full skill, which replaces this listing:
-
-- Any agent that reads SKILL.md: `npx skills add omnigami-ai/screen-lit-mockups`
-- Claude Code: `/plugin marketplace add omnigami-ai/skills`, then `/plugin install omnigami-screen-lit-mockups@omnigami`

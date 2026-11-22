@@ -5,7 +5,7 @@ description: "Device film: a launch film of your real product on photoreal devic
 
 # Device film (listing)
 
-This is the listing of an omnigami Pro skill. The skill itself is in a private repository that buyers get access to;
+This is the listing of an omnigami Pro skill. The complete skill is delivered through the omnigami installer;
 this folder holds no steps or code, so don't try to make anything from it.
 
 **What it makes:** A launch film of your real product on photoreal devices, cut like a hardware launch. Give it your product. It puts your real screens on a photoreal laptop and phone: the laptop swings in and opens, captions stand alone on a light field, and your UI moves the way your app does, with time to read every beat.
@@ -23,8 +23,3 @@ https://omnigami.ai/skills/product-film (copy its install prompt there, or run `
 Sign in with the email used for payment. Copy the install prompt at https://omnigami.ai/skills/device-film, or run `npx omnigami login`,
 then `npx omnigami install device-film`. Signed-in download is also available.
 
-GitHub remains an alternative: connect it in [Your skills](https://omnigami.ai/account), accept the invitation, then install
-the full skill, which replaces this listing:
-
-- Any agent that reads SKILL.md: `npx skills add omnigami-ai/device-film`
-- Claude Code: `/plugin marketplace add omnigami-ai/skills`, then `/plugin install omnigami-device-film@omnigami`

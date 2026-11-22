@@ -5,7 +5,7 @@ description: "Cutout film: a launch film of your real product, in a stepped cut-
 
 # Cutout film (listing)
 
-This is the listing of an omnigami Pro skill. The skill itself is in a private repository that buyers get access to;
+This is the listing of an omnigami Pro skill. The complete skill is delivered through the omnigami installer;
 this folder holds no steps or code, so don't try to make anything from it.
 
 **What it makes:** A launch film of your real product, in a stepped cut-paper style. Give it your product. It redraws your real screens large and crisp, 12 frames a second, on flat color fields that change by hard cuts. An oversized cursor leans into each click, and every beat has room to be read.
@@ -23,8 +23,3 @@ https://omnigami.ai/skills/product-film (copy its install prompt there, or run `
 Sign in with the email used for payment. Copy the install prompt at https://omnigami.ai/skills/cutout-film, or run `npx omnigami login`,
 then `npx omnigami install cutout-film`. Signed-in download is also available.
 
-GitHub remains an alternative: connect it in [Your skills](https://omnigami.ai/account), accept the invitation, then install
-the full skill, which replaces this listing:
-
-- Any agent that reads SKILL.md: `npx skills add omnigami-ai/cutout-film`
-- Claude Code: `/plugin marketplace add omnigami-ai/skills`, then `/plugin install omnigami-cutout-film@omnigami`

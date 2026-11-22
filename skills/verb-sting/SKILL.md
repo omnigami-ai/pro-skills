@@ -5,7 +5,7 @@ description: "Verb sting: short phrases, one per beat, with your app doing each 
 
 # Verb sting (listing)
 
-This is the listing of an omnigami Pro skill. The skill itself is in a private repository that buyers get access to;
+This is the listing of an omnigami Pro skill. The complete skill is delivered through the omnigami installer;
 this folder holds no steps or code, so don't try to make anything from it.
 
 **What it makes:** Short phrases, one per beat, with your app doing each one between the words. A sting for a product with a few real actions. Short phrases cut on the beat, “Send it.” “Get paid.”, and each one splits as your real screen pops in between its words and does that action, ending on your lockup.
@@ -23,8 +23,3 @@ https://omnigami.ai/skills/product-film (copy its install prompt there, or run `
 Sign in with the email used for payment. Copy the install prompt at https://omnigami.ai/skills/verb-sting, or run `npx omnigami login`,
 then `npx omnigami install verb-sting`. Signed-in download is also available.
 
-GitHub remains an alternative: connect it in [Your skills](https://omnigami.ai/account), accept the invitation, then install
-the full skill, which replaces this listing:
-
-- Any agent that reads SKILL.md: `npx skills add omnigami-ai/verb-sting`
-- Claude Code: `/plugin marketplace add omnigami-ai/skills`, then `/plugin install omnigami-verb-sting@omnigami`

@@ -5,7 +5,7 @@ description: "Assistant film: your assistant doing one real job, filmed through 
 
 # Assistant film (listing)
 
-This is the listing of an omnigami Pro skill. The skill itself is in a private repository that buyers get access to;
+This is the listing of an omnigami Pro skill. The complete skill is delivered through the omnigami installer;
 this folder holds no steps or code, so don't try to make anything from it.
 
 **What it makes:** Your assistant doing one real job, filmed through its UI in depth. Give it your working product. It captures a request, the assistant’s evidence, its action and the result, then films your real screens with raised UI, traveling focus and a moving camera. A wide and a tall MP4 with music, plus the editable film.
@@ -23,8 +23,3 @@ https://omnigami.ai/skills/product-film (copy its install prompt there, or run `
 Sign in with the email used for payment. Copy the install prompt at https://omnigami.ai/skills/assistant-film, or run `npx omnigami login`,
 then `npx omnigami install assistant-film`. Signed-in download is also available.
 
-GitHub remains an alternative: connect it in [Your skills](https://omnigami.ai/account), accept the invitation, then install
-the full skill, which replaces this listing:
-
-- Any agent that reads SKILL.md: `npx skills add omnigami-ai/assistant-film`
-- Claude Code: `/plugin marketplace add omnigami-ai/skills`, then `/plugin install omnigami-assistant-film@omnigami`

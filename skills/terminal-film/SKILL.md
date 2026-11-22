@@ -5,7 +5,7 @@ description: "Terminal film: your real terminal, big headlines and a 3D brand en
 
 # Terminal film (listing)
 
-This is the listing of an omnigami Pro skill. The skill itself is in a private repository that buyers get access to;
+This is the listing of an omnigami Pro skill. The complete skill is delivered through the omnigami installer;
 this folder holds no steps or code, so don't try to make anything from it.
 
 **What it makes:** Your real terminal, big headlines and a 3D brand ending. A launch film for a developer tool with a real CLI. Your actual commands and results play in a terminal window, each step introduced by one big headline, before your mark leads into your lockup and address.
@@ -23,8 +23,3 @@ https://omnigami.ai/skills/product-film (copy its install prompt there, or run `
 Sign in with the email used for payment. Copy the install prompt at https://omnigami.ai/skills/terminal-film, or run `npx omnigami login`,
 then `npx omnigami install terminal-film`. Signed-in download is also available.
 
-GitHub remains an alternative: connect it in [Your skills](https://omnigami.ai/account), accept the invitation, then install
-the full skill, which replaces this listing:
-
-- Any agent that reads SKILL.md: `npx skills add omnigami-ai/terminal-film`
-- Claude Code: `/plugin marketplace add omnigami-ai/skills`, then `/plugin install omnigami-terminal-film@omnigami`

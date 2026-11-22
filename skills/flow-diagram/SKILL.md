@@ -5,7 +5,7 @@ description: "Flow diagram: show where the work goes, and what changes when it a
 
 # Flow diagram (listing)
 
-This is the listing of an omnigami Pro skill. The skill itself is in a private repository that buyers get access to;
+This is the listing of an omnigami Pro skill. The complete skill is delivered through the omnigami installer;
 this folder holds no steps or code, so don't try to make anything from it.
 
 **What it makes:** Show where the work goes, and what changes when it arrives. Show how work moves through your product, from the first request to the result. Your real panels stay connected as signals carry each hand-off, nudge the receiving card and reveal what changed. The route stays clear, even when the diagram is still.
@@ -23,8 +23,3 @@ https://omnigami.ai/skills/cursor-camera (copy its install prompt there, or run 
 Sign in with the email used for payment. Copy the install prompt at https://omnigami.ai/skills/flow-diagram, or run `npx omnigami login`,
 then `npx omnigami install flow-diagram`. Signed-in download is also available.
 
-GitHub remains an alternative: connect it in [Your skills](https://omnigami.ai/account), accept the invitation, then install
-the full skill, which replaces this listing:
-
-- Any agent that reads SKILL.md: `npx skills add omnigami-ai/flow-diagram`
-- Claude Code: `/plugin marketplace add omnigami-ai/skills`, then `/plugin install omnigami-flow-diagram@omnigami`
