@@ -1,6 +1,6 @@
 ---
 name: how-to-carousel
-description: "How-to carousel: teach one useful thing, one page at a time. Turn one problem your product solves into a useful how-to carousel. Lead readers through the task with real screens, clear instructions and photographs. Get eight portrait pages, a LinkedIn-ready PDF, post copy, alt text and editable source. omnigami Pro skill, from https://omnigami.ai/skills/how-to-carousel."
+description: "How-to carousel: teach one useful thing, one page at a time. Turn one problem your product solves into an eight-page how-to carousel in your own brand. Real screens on rendered phones, clear steps and photographs, with a LinkedIn-ready PDF, post copy, alt text and editable source. omnigami Pro skill, from https://omnigami.ai/skills/how-to-carousel."
 ---
 
 # How-to carousel (listing)
@@ -8,7 +8,7 @@ description: "How-to carousel: teach one useful thing, one page at a time. Turn 
 This is the listing of an omnigami Pro skill. The complete skill is delivered through the omnigami installer;
 this folder holds no steps or code, so don't try to make anything from it.
 
-**What it makes:** Teach one useful thing, one page at a time. Turn one problem your product solves into a useful how-to carousel. Lead readers through the task with real screens, clear instructions and photographs. Get eight portrait pages, a LinkedIn-ready PDF, post copy, alt text and editable source.
+**What it makes:** Teach one useful thing, one page at a time. Turn one problem your product solves into an eight-page how-to carousel in your own brand. Real screens on rendered phones, clear steps and photographs, with a LinkedIn-ready PDF, post copy, alt text and editable source.
 
 **Where to get it:** https://omnigami.ai/skills/how-to-carousel ($4.99, once).
 

@@ -1,6 +1,6 @@
 ---
 name: sales-deck
-description: "Sales deck: a product deck made to send, read and forward. Make a sales deck your buyer can read and forward. Lead with their questions, show the answers in your real product and give them a useful next step. Photographs, large screens and clear copy carry the story across HTML, PDF, silent MP4 and PowerPoint. omnigami Pro skill, from https://omnigami.ai/skills/sales-deck. Use for a sales leave-behind or buyer pre-read that makes sense without a presenter."
+description: "Sales deck: a product deck made to send, read and forward. Make a sales deck in your own brand that your buyer can read and forward. It leads with their questions, answers them in your real product on rendered devices and ends on one next step, in HTML, PDF, silent MP4 and editable PowerPoint. omnigami Pro skill, from https://omnigami.ai/skills/sales-deck. Use for a sales leave-behind or buyer pre-read that makes sense without a presenter."
 ---
 
 # Sales deck (listing)
@@ -8,7 +8,7 @@ description: "Sales deck: a product deck made to send, read and forward. Make a 
 This is the listing of an omnigami Pro skill. The complete skill is delivered through the omnigami installer;
 this folder holds no steps or code, so don't try to make anything from it.
 
-**What it makes:** A product deck made to send, read and forward. Make a sales deck your buyer can read and forward. Lead with their questions, show the answers in your real product and give them a useful next step. Photographs, large screens and clear copy carry the story across HTML, PDF, silent MP4 and PowerPoint.
+**What it makes:** A product deck made to send, read and forward. Make a sales deck in your own brand that your buyer can read and forward. It leads with their questions, answers them in your real product on rendered devices and ends on one next step, in HTML, PDF, silent MP4 and editable PowerPoint.
 
 **Where to get it:** https://omnigami.ai/skills/sales-deck ($4.99, once).
 

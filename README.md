@@ -27,7 +27,7 @@ These listings hold no steps or code. omnigami's free skills are free with an om
 | [Launch kit](https://omnigami.ai/skills/launch-kit) | One launch. Every place you share it. | $4.99 | |
 | [Flow diagram](https://omnigami.ai/skills/flow-diagram) | Show where the work goes, and what changes when it arrives. | $4.99 | [Cursor camera](https://omnigami.ai/skills/cursor-camera) |
 | [Recording film](https://omnigami.ai/skills/recording-film) | Your real app in use, filmed on a photoreal iPhone. | $4.99 | [Cursor camera](https://omnigami.ai/skills/cursor-camera) |
-| [Live demo](https://omnigami.ai/skills/live-demo) | A working demo of your product, playing right on your page. | $7.99 | [Cursor camera](https://omnigami.ai/skills/cursor-camera) |
+| [Guided product demo](https://omnigami.ai/skills/live-demo) | Show one useful task from start to result. | $7.99 | [Cursor camera](https://omnigami.ai/skills/cursor-camera) |
 | [Exploded view film](https://omnigami.ai/skills/exploded-view-film) | An exploded view film of your physical product, from its real internal parts. | $7.99 | [Product film](https://omnigami.ai/skills/product-film) |
 | [Case study deck](https://omnigami.ai/skills/case-study-deck) | One customer. One decision. A story worth showing. | $4.99 | |
 | [How-to carousel](https://omnigami.ai/skills/how-to-carousel) | Teach one useful thing, one page at a time. | $4.99 | |
@@ -42,6 +42,8 @@ These listings hold no steps or code. omnigami's free skills are free with an om
 | [Dark Technical Product Site](https://omnigami.ai/skills/dark-technical-product-site) | An engineered, dark website for a precise product. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
 | [Photo Glass Product Site](https://omnigami.ai/skills/photo-glass-product-site) | Your product, photographed in its world, behind glass. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
 | [Calm Health App Site](https://omnigami.ai/skills/calm-health-app-site) | A calm, clear website for an app people trust. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Explainer film](https://omnigami.ai/skills/explainer-film) | Explain what your product is, then show it working. | $7.99 | [Product film](https://omnigami.ai/skills/product-film) |
+| [Presenter film](https://omnigami.ai/skills/presenter-film) | Explain one useful task, then show it working. | $4.99 | [Product film](https://omnigami.ai/skills/product-film) |
 
-Or get all 34 with the [omnigami pass](https://omnigami.ai/skills/pass).
+Or get all 36 with the [omnigami pass](https://omnigami.ai/skills/pass).
 omnigami is not affiliated with Anthropic.

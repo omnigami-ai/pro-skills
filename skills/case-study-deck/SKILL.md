@@ -1,6 +1,6 @@
 ---
 name: case-study-deck
-description: "Case study deck: one customer. One decision. A story worth showing. Turn a customer’s experience into a visual case study. Connect their brief, the choices they faced and the result with real product evidence, imagery and a clear customer voice. Present the story in HTML or share a PDF, silent MP4 and editable PowerPoint. omnigami Pro skill, from https://omnigami.ai/skills/case-study-deck."
+description: "Case study deck: one customer. One decision. A story worth showing. Turn one customer’s decision into a case study in your own brand. Their brief, the choices they faced and the result, shown in your real product on rendered devices with a clear customer voice, in HTML, PDF, silent MP4 and editable PowerPoint. omnigami Pro skill, from https://omnigami.ai/skills/case-study-deck."
 ---
 
 # Case study deck (listing)
@@ -8,7 +8,7 @@ description: "Case study deck: one customer. One decision. A story worth showing
 This is the listing of an omnigami Pro skill. The complete skill is delivered through the omnigami installer;
 this folder holds no steps or code, so don't try to make anything from it.
 
-**What it makes:** One customer. One decision. A story worth showing. Turn a customer’s experience into a visual case study. Connect their brief, the choices they faced and the result with real product evidence, imagery and a clear customer voice. Present the story in HTML or share a PDF, silent MP4 and editable PowerPoint.
+**What it makes:** One customer. One decision. A story worth showing. Turn one customer’s decision into a case study in your own brand. Their brief, the choices they faced and the result, shown in your real product on rendered devices with a clear customer voice, in HTML, PDF, silent MP4 and editable PowerPoint.
 
 **Where to get it:** https://omnigami.ai/skills/case-study-deck ($4.99, once).
 

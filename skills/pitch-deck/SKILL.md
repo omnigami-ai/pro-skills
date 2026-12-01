@@ -1,6 +1,6 @@
 ---
 name: pitch-deck
-description: "Pitch deck: your product. Your facts. Your pitch. Build a fundraising story from your real product screens and business facts. Bring the problem, market, product, traction, team and ask together in a visual presentation, with presenter notes and matching HTML, PDF, silent MP4 and editable PowerPoint. omnigami Pro skill, from https://omnigami.ai/skills/pitch-deck."
+description: "Pitch deck: your product. Your facts. Your pitch. Build a fundraising story in your own brand from your real product screens and business facts. Problem, market, product, traction, team and ask, with charts drawn only from your numbers, presenter notes, HTML, PDF, silent MP4 and editable PowerPoint. omnigami Pro skill, from https://omnigami.ai/skills/pitch-deck."
 ---
 
 # Pitch deck (listing)
@@ -8,7 +8,7 @@ description: "Pitch deck: your product. Your facts. Your pitch. Build a fundrais
 This is the listing of an omnigami Pro skill. The complete skill is delivered through the omnigami installer;
 this folder holds no steps or code, so don't try to make anything from it.
 
-**What it makes:** Your product. Your facts. Your pitch. Build a fundraising story from your real product screens and business facts. Bring the problem, market, product, traction, team and ask together in a visual presentation, with presenter notes and matching HTML, PDF, silent MP4 and editable PowerPoint.
+**What it makes:** Your product. Your facts. Your pitch. Build a fundraising story in your own brand from your real product screens and business facts. Problem, market, product, traction, team and ask, with charts drawn only from your numbers, presenter notes, HTML, PDF, silent MP4 and editable PowerPoint.
 
 **Where to get it:** https://omnigami.ai/skills/pitch-deck ($4.99, once).
 
