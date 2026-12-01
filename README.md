@@ -2,7 +2,7 @@
 
 Listings of omnigami's Pro skills for Claude Code and other agents that read SKILL.md. Each Pro skill lives in its
 own private repository. Buy it at omnigami.ai, sign in with the payment email and copy its install prompt, or run
-`npx omnigami login`, then `npx omnigami install <slug>`. Signed-in downloads and GitHub invitations remain alternatives.
+`npx omnigami login`, then `npx omnigami install <slug>`. A signed-in download is the alternative.
 These listings hold no steps or code. omnigami's free skills are free with an omnigami account:
 [omnigami.ai/skills](https://omnigami.ai/skills).
 
