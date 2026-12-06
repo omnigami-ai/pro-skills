@@ -47,6 +47,7 @@ These listings hold no steps or code. omnigami's free skills are free with an om
 | [After Dark Product Site](https://omnigami.ai/skills/after-dark-product-site) | Warm-black serif pages, with a cinematic opening. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
 | [Daylight Photo Site](https://omnigami.ai/skills/daylight-photo-site) | Big photographs, quiet pages and your real product. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
 | [Color Field Product Site](https://omnigami.ai/skills/color-field-product-site) | Bright color fields, bold type and your real product. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Night Shift SaaS Site](https://omnigami.ai/skills/night-shift-saas-site) | An after-hours dark site, with a quiet component reveal. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
 
-Or get all 39 with the [omnigami pass](https://omnigami.ai/skills/pass).
+Or get all 40 with the [omnigami pass](https://omnigami.ai/skills/pass).
 omnigami is not affiliated with Anthropic.
