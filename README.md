@@ -44,6 +44,9 @@ These listings hold no steps or code. omnigami's free skills are free with an om
 | [Calm Health App Site](https://omnigami.ai/skills/calm-health-app-site) | A calm, clear website for an app people trust. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
 | [Explainer film](https://omnigami.ai/skills/explainer-film) | Explain what your product is, then show it working. | $7.99 | [Product film](https://omnigami.ai/skills/product-film) |
 | [Presenter film](https://omnigami.ai/skills/presenter-film) | Explain one useful task, then show it working. | $4.99 | [Product film](https://omnigami.ai/skills/product-film) |
+| [After Dark Product Site](https://omnigami.ai/skills/after-dark-product-site) | Warm-black serif pages, with a cinematic opening. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Daylight Photo Site](https://omnigami.ai/skills/daylight-photo-site) | Big photographs, quiet pages and your real product. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
+| [Color Field Product Site](https://omnigami.ai/skills/color-field-product-site) | Bright color fields, bold type and your real product. | $4.99 | [Warm Rounded App Site](https://omnigami.ai/skills/warm-rounded-app-site) |
 
-Or get all 36 with the [omnigami pass](https://omnigami.ai/skills/pass).
+Or get all 39 with the [omnigami pass](https://omnigami.ai/skills/pass).
 omnigami is not affiliated with Anthropic.
